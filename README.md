@@ -9,8 +9,6 @@ Check out my <a href="https://www.bloodalibi.com">portfolio</a>!
 
 ---
 
-### About me
-
 I'm an independent developer with a passion for games, programming and technology. I enjoy doing a bit of everything, from writing code to designing interfaces and bringing new ideas to life!
 
 I spent three years developing roleplay games. That's where I learned the basics of game development before moving on to other game engines and programming languages.
